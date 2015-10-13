@@ -10,5 +10,5 @@ After you highlight text you want to annotate you need to right click onto the a
 ###How do I save annotations?###
 Since we don’t actually store the annotations you made you need the "Export annotation" button to retrieve the annotations in RDF-format. You can then plug them back in later by copying the RDF into the dialog on "Import Annotations".
 
-###when I annotate a symbol and enter a symbol name, clicking on save does not work, I can only cancel my way ouf of the dialogue.###
+###When I annotate a symbol and enter a symbol name, clicking on save does not work, I can only cancel my way ouf of the dialogue.###
 Make sure you entered valid content into the dialog fields. You can only click save if the annotation fulfils the requirements in the KAnnSpec (you can also click on the question mark next to the input field). The input fields should have a green/red frame on valid/invalid input.
